@@ -164,3 +164,4 @@ void RacerGame::updateWeapon() {
 }
 
 }  // namespace Racer
+
